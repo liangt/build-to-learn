@@ -11,6 +11,7 @@
 |------|------|
 | [`distributed-training/`](./distributed-training/) | 同一套 GPT 训练任务，演示 PyTorch DDP / DeepSpeed / Ray |
 | [`course/agentic-robotics/`](./course/agentic-robotics/) | Agentic Robotics 笔记 |
+| [`mcp_demo/`](./mcp_demo/) | 用积木定位示例说明 MCP 如何发现和调用工具，以及如何接到大模型的 tool call |
 
 ## 怎么用
 
